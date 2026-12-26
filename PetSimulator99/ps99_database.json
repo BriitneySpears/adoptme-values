@@ -27798,5 +27798,205 @@
     "category": "titanic",
     "rarity": "Unknown",
     "localPath": "PetSimulator99/images/titanic/Titanic_Frost_Rabbit.png"
+  },
+  {
+    "id": "Gargantuan Santa Dominus",
+    "name": "Gargantuan Santa Dominus",
+    "displayName": "Gargantuan Santa Dominus",
+    "category": "gargantuan",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Santa_Dominus.png"
+  },
+  {
+    "id": "Gargantuan Spookmas Snowman",
+    "name": "Gargantuan Spookmas Snowman",
+    "displayName": "Gargantuan Spookmas Snowman",
+    "category": "gargantuan",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/gargantuan/Gargantuan_Spookmas_Snowman.png"
+  },
+  {
+    "id": "Huge Foxfire Fennec",
+    "name": "Huge Foxfire Fennec",
+    "displayName": "Huge Foxfire Fennec",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Foxfire_Fennec.png"
+  },
+  {
+    "id": "Huge Smoresman",
+    "name": "Huge Smoresman",
+    "displayName": "Huge Smoresman",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Smoresman.png"
+  },
+  {
+    "id": "Huge Greedy Goblin",
+    "name": "Huge Greedy Goblin",
+    "displayName": "Huge Greedy Goblin",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Greedy_Goblin.png"
+  },
+  {
+    "id": "Huge Gingerbread Cat",
+    "name": "Huge Gingerbread Cat",
+    "displayName": "Huge Gingerbread Cat",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Gingerbread_Cat.png"
+  },
+  {
+    "id": "Huge Festive Cardinal",
+    "name": "Huge Festive Cardinal",
+    "displayName": "Huge Festive Cardinal",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Festive_Cardinal.png"
+  },
+  {
+    "id": "Huge Yulehowl Wolf",
+    "name": "Huge Yulehowl Wolf",
+    "displayName": "Huge Yulehowl Wolf",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Yulehowl_Wolf.png"
+  },
+  {
+    "id": "Huge Gingerbread Corgi",
+    "name": "Huge Gingerbread Corgi",
+    "displayName": "Huge Gingerbread Corgi",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Gingerbread_Corgi.png"
+  },
+  {
+    "id": "Huge Frostfire Bison",
+    "name": "Huge Frostfire Bison",
+    "displayName": "Huge Frostfire Bison",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Frostfire_Bison.png"
+  },
+  {
+    "id": "Huge Silver Moose",
+    "name": "Huge Silver Moose",
+    "displayName": "Huge Silver Moose",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Silver_Moose.png"
+  },
+  {
+    "id": "Huge Spookmas Monkey",
+    "name": "Huge Spookmas Monkey",
+    "displayName": "Huge Spookmas Monkey",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Spookmas_Monkey.png"
+  },
+  {
+    "id": "Huge Spookmas Present Spider",
+    "name": "Huge Spookmas Present Spider",
+    "displayName": "Huge Spookmas Present Spider",
+    "category": "huge",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/huge/Huge_Spookmas_Present_Spider.png"
+  },
+  {
+    "id": "Titanic Snowman Yeti",
+    "name": "Titanic Snowman Yeti",
+    "displayName": "Titanic Snowman Yeti",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Snowman_Yeti.png"
+  },
+  {
+    "id": "Titanic Sleigh Cat",
+    "name": "Titanic Sleigh Cat",
+    "displayName": "Titanic Sleigh Cat",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Sleigh_Cat.png"
+  },
+  {
+    "id": "Titanic Yulemare Horse",
+    "name": "Titanic Yulemare Horse",
+    "displayName": "Titanic Yulemare Horse",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Yulemare_Horse.png"
+  },
+  {
+    "id": "Titanic Present Dragon",
+    "name": "Titanic Present Dragon",
+    "displayName": "Titanic Present Dragon",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Present_Dragon.png"
+  },
+  {
+    "id": "Spookmas Monkey",
+    "name": "Spookmas Monkey",
+    "displayName": "Spookmas Monkey",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Spookmas_Monkey.png"
+  },
+  {
+    "id": "Greedy Goblin",
+    "name": "Greedy Goblin",
+    "displayName": "Greedy Goblin",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Greedy_Goblin.png"
+  },
+  {
+    "id": "Spookmas Reindeer",
+    "name": "Spookmas Reindeer",
+    "displayName": "Spookmas Reindeer",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Spookmas_Reindeer.png"
+  },
+  {
+    "id": "Jolly Moose",
+    "name": "Jolly Moose",
+    "displayName": "Jolly Moose",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Jolly_Moose.png"
+  },
+  {
+    "id": "Elf Cat",
+    "name": "Elf Cat",
+    "displayName": "Elf Cat",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Elf_Cat.png"
+  },
+  {
+    "id": "Spookmas Present Spider",
+    "name": "Spookmas Present Spider",
+    "displayName": "Spookmas Present Spider",
+    "category": "exotics",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/exotics/Spookmas_Present_Spider.png"
+  },
+  {
+    "id": "Titanic Spookmas Cat",
+    "name": "Titanic Spookmas Cat",
+    "displayName": "Titanic Spookmas Cat",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Spookmas_Cat.png"
+  },
+  {
+    "id": "Titanic Festive Elf",
+    "name": "Titanic Festive Elf",
+    "displayName": "Titanic Festive Elf",
+    "category": "titanic",
+    "rarity": "Unknown",
+    "localPath": "PetSimulator99/images/titanic/Titanic_Festive_Elf.png"
   }
 ]
