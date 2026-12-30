@@ -1476,6 +1476,24 @@
     }
   },
   {
+    "id": "starlight_gravity",
+    "name": "Starlight-gravity",
+    "category": "Fruits",
+    "localPath": "BloxFruits/images/starlight_gravity.webp",
+    "variants": {
+      "regular": {
+        "value": "N/A",
+        "demand": "Stable",
+        "beliPrice": "N/A"
+      },
+      "permanent": {
+        "value": "N/A",
+        "demand": "High",
+        "robuxPrice": "N/A"
+      }
+    }
+  },
+  {
     "id": "nuclear_bomb",
     "name": "Nuclear-bomb",
     "category": "Fruits",
@@ -1498,24 +1516,6 @@
     "name": "Matrix-eagle",
     "category": "Fruits",
     "localPath": "BloxFruits/images/matrix_eagle.webp",
-    "variants": {
-      "regular": {
-        "value": "N/A",
-        "demand": "Stable",
-        "beliPrice": "N/A"
-      },
-      "permanent": {
-        "value": "N/A",
-        "demand": "High",
-        "robuxPrice": "N/A"
-      }
-    }
-  },
-  {
-    "id": "starlight_gravity",
-    "name": "Starlight-gravity",
-    "category": "Fruits",
-    "localPath": "BloxFruits/images/starlight_gravity.webp",
     "variants": {
       "regular": {
         "value": "N/A",
